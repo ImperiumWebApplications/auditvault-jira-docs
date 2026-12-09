@@ -22,8 +22,8 @@
   <main>
     <h1>Privacy Policy &amp; End User License Agreement (EULA)</h1>
     <p><strong>Publisher:</strong> AskSpace Software • <strong>Effective Date:</strong> December 9, 2026</p>
-    <h2>1. Data Processed Inside Your Tenant</h2>
-    <p>AuditVault reads Jira project metadata, project role assignments, group names, group member display names/account IDs/active status, permission scheme definitions, and native Jira audit log summaries solely to provide access drift monitoring and compliance reporting to your Jira Administrators.</p>
+    <h2>1. Zero-PII Data Processed Inside Your Tenant</h2>
+    <p>AuditVault reads Jira project metadata, project role assignments, group names, opaque Atlassian <code>accountId</code> identifiers with active/inactive flags, permission scheme definitions, and native Jira audit log summaries solely to provide access drift monitoring and compliance reporting to your Jira Administrators. <strong>AuditVault stores zero personal data (no user names, emails, avatars, or PII) at rest</strong>—only opaque Atlassian <code>accountId</code> references are persisted inside Forge storage, and display names are resolved dynamically in memory from Jira APIs when an administrator opens the app or generates an export.</p>
     <h2>2. No External Data Transfer or Sale</h2>
     <p>We do not transmit, store, sell, or share any customer Jira data outside Atlassian Cloud. All persisted records reside solely inside Atlassian Forge storage bound to your Jira Cloud site.</p>
     <h2>3. Data Retention &amp; Deletion</h2>
